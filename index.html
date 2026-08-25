@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>J&I Elegance | Moda Feminina e Masculina</title>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+  <!-- FontAwesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header / Navegação -->
+  <header class="header">
+    <div class="container nav-container">
+      <a href="#" class="logo">
+        <span class="logo-title">J&I</span>
+        <span class="logo-subtitle">ELEGANCE</span>
+      </a>
+      <nav class="navbar">
+        <ul>
+          <li><a href="#home">Início</a></li>
+          <li><a href="#sobre">A Loja</a></li>
+          <li><a href="#produtos">Produtos</a></li>
+          <li><a href="#localizacao">Localização</a></li>
+          <li><a href="https://wa.me/5547992567463" target="_blank" class="btn-nav"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a></li>
+        </ul>
+      </nav>
+      <div class="mobile-toggle" id="mobile-menu">
+        <i class="fa-solid fa-bars"></i>
+      </div>
+    </div>
+  </header>
+
+  <!-- Banner Principal / Hero -->
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <p class="tagline">Estilo que impressiona. Confiança que permanece.</p>
+      <h1>J&I ELEGANCE</h1>
+      <p class="subtext">Moda Feminina e Masculina</p>
+      <div class="hero-buttons">
+        <a href="#produtos" class="btn btn-primary">Ver Produtos</a>
+        <a href="https://wa.me/5547992567463" target="_blank" class="btn btn-outline">
+          <i class="fa-brands fa-whatsapp"></i> Fazer Pedido
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sobre a Loja -->
+  <section id="sobre" class="section sobre">
+    <div class="container sobre-grid">
+      <div class="sobre-text">
+        <h2>Bem-vindo à J&I Elegance</h2>
+        <div class="divider"></div>
+        <p>A <strong>J&I Elegance</strong> foi feita para pessoas que buscam sofisticação, bom gosto e peças com caimento impecável.</p>
+        <p>Oferecemos o melhor da moda masculina, feminina, acessórios finos e perfumaria importada em Ilhota-SC.</p>
+        <ul class="diferenciais">
+          <li><i class="fa-solid fa-check-double"></i> Moda Feminina e Masculina</li>
+          <li><i class="fa-solid fa-truck-fast"></i> Enviamos para toda a região</li>
+          <li><i class="fa-solid fa-location-dot"></i> Loja física no Centro de Ilhota-SC</li>
+        </ul>
+      </div>
+      <div class="sobre-card">
+        <!-- Foto da Fachada da Loja enviada por você -->
+        <div class="fachada-box">
+          <img src="fachada_loja.png" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&q=80&w=800';" alt="Fachada J&I Elegance">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Vitrine de Produtos com AS FOTOS ENVIADAS POR VOCÊ -->
+  <section id="produtos" class="section produtos">
+    <div class="container">
+      <h2 class="title-center">Nossa Coleção</h2>
+      <p class="subtitle-center">Confira os destaques das roupas, gravatas e perfumaria da nossa loja</p>
+      <div class="divider center"></div>
+
+      <!-- Filtros -->
+      <div class="filter-buttons">
+        <button class="filter-btn active" data-filter="all">Todos</button>
+        <button class="filter-btn" data-filter="feminino">Feminino</button>
+        <button class="filter-btn" data-filter="masculino">Masculino</button>
+        <button class="filter-btn" data-filter="perfumes">Perfumes</button>
+      </div>
+
+      <!-- Grid de Produtos -->
+      <div class="products-grid">
+        
+        <!-- Foto 1: Look Feminino (Blusa preta e saia bege) -->
+        <div class="product-card" data-category="feminino">
+          <div class="product-img">
+            <img src="look_feminino.png" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&q=80&w=600';" alt="Look Feminino Blusa e Saia Elegante">
+            <span class="badge">Feminino</span>
+          </div>
+          <div class="product-info">
+            <h3>Look Elegante Feminino</h3>
+            <p>Blusa preta com detalhes nos ombros e saia midi plissada tom bege com botões dourados.</p>
+            <a href="https://wa.me/5547992567463?text=Olá!%20Gostei%20do%20Look%20Feminino%20(Blusa%20e%20Saia)" target="_blank" class="btn-card-wa"><i class="fa-brands fa-whatsapp"></i> Consultar Peça</a>
+          </div>
+        </div>
+
+        <!-- Foto 2: Terno Azul e Look Feminino de Manequim -->
+        <div class="product-card" data-category="masculino">
+          <div class="product-img">
+            <img src="manequins_colecao.png" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1594938298603-c8148c4dae35?auto=format&fit=crop&q=80&w=600';" alt="Terno Azul Masculino e Saia Azul Feminina">
+            <span class="badge">Masculino & Feminino</span>
+          </div>
+          <div class="product-info">
+            <h3>Terno Slim & Moda Executiva</h3>
+            <p>Terno completo azul bic com gravata clara e conjunto feminino saia e lenço acetinado.</p>
+            <a href="https://wa.me/5547992567463?text=Olá!%20Quero%20saber%20mais%20sobre%20os%20Ternos%20Slim" target="_blank" class="btn-card-wa"><i class="fa-brands fa-whatsapp"></i> Consultar Peça</a>
+          </div>
+        </div>
+
+        <!-- Foto 3: Gravatas por R$ 34,99 -->
+        <div class="product-card" data-category="masculino">
+          <div class="product-img">
+            <img src="gravatas_promocao.png" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1589756823695-278bc923f962?auto=format&fit=crop&q=80&w=600';" alt="Gravatas Finas J&I Elegance">
+            <span class="badge highlight">R$ 34,99</span>
+          </div>
+          <div class="product-info">
+            <h3>Coleção de Gravatas</h3>
+            <p>Gravatas em diversas cores e texturas (vermelha, azul, preta, verde oliva) para compor seu terno.</p>
+            <span class="price">A partir de R$ 34,99</span>
+            <a href="https://wa.me/5547992567463?text=Olá!%20Tenho%20interesse%20nas%20Gravatas%20de%20R$%2034,99" target="_blank" class="btn-card-wa"><i class="fa-brands fa-whatsapp"></i> Pedir pelo WhatsApp</a>
+          </div>
+        </div>
+
+        <!-- Foto 4: Perfume Shaheen Silver (Lattafa) -->
+        <div class="product-card" data-category="perfumes">
+          <div class="product-img">
+            <img src="perfume_shaheen.png" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1523293182086-7651a899d37f?auto=format&fit=crop&q=80&w=600';" alt="Perfume Shaheen Silver Lattafa Pride">
+            <span class="badge">Perfumaria Importada</span>
+          </div>
+          <div class="product-info">
+            <h3>Shaheen Silver - Lattafa</h3>
+            <p>Perfume árabe importado Eau de Parfum (100ml). Fragrância marcante e frasco exclusivo de luxo.</p>
+            <a href="https://wa.me/5547992567463?text=Olá!%20Gostaria%20de%20saber%20o%20preço%20do%20Perfume%20Shaheen%20Silver" target="_blank" class="btn-card-wa"><i class="fa-brands fa-whatsapp"></i> Consultar Perfume</a>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="more-products">
+        <p>Quer conferir mais fotos e peças disponíveis em nosso estoque?</p>
+        <a href="https://wa.me/5547992567463" target="_blank" class="btn btn-whatsapp">
+          <i class="fa-brands fa-whatsapp"></i> Chame no WhatsApp (47) 99256-7463
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Localização e Endereço -->
+  <section id="localizacao" class="section localizacao">
+    <div class="container grid-2">
+      <div class="location-info">
+        <h2>Onde Estamos</h2>
+        <div class="divider"></div>
+        <p class="location-desc">Venha conhecer a nossa loja física e experimentar nossas coleções!</p>
+        
+        <div class="info-item">
+          <i class="fa-solid fa-location-dot"></i>
+          <div>
+            <strong>Endereço:</strong>
+            <p>Ricardo Paulino Mães, nº 619 - Centro<br>Ilhota - SC, 88320-000</p>
+          </div>
+        </div>
+
+        <div class="info-item">
+          <i class="fa-solid fa-truck"></i>
+          <div>
+            <strong>Entregas:</strong>
+            <p>Enviamos para toda a região!</p>
+          </div>
+        </div>
+
+        <div class="info-item">
+          <i class="fa-brands fa-instagram"></i>
+          <div>
+            <strong>Instagram:</strong>
+            <p><a href="https://instagram.com/jei3.elegance" target="_blank">@jei3.elegance</a></p>
+          </div>
+        </div>
+
+        <div class="info-item">
+          <i class="fa-brands fa-whatsapp"></i>
+          <div>
+            <strong>Pedidos & Dúvidas:</strong>
+            <p><a href="https://wa.me/5547992567463" target="_blank">(47) 99256-7463</a></p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mapa do Google -->
+      <div class="map-container">
+        <iframe 
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3557.876!2d-48.8285!3d-26.8988!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjbCsDUzJzU1LjciUyA0OMKwNDknNDIuNiJX!5e0!3m2!1spt-BR!2sbr!4v1600000000000!5m2!1spt-BR!2sbr" 
+          width="100%" height="380" style="border:0; border-radius: 8px;" allowfullscreen="" loading="lazy">
+        </iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- Rodapé -->
+  <footer id="contato">
+    <div class="container footer-content">
+      <div class="footer-brand">
+        <h3>J&I ELEGANCE</h3>
+        <p>Moda Feminina e Masculina</p>
+      </div>
+      <div class="footer-social">
+        <a href="https://instagram.com/jei3.elegance" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+        <a href="https://wa.me/5547992567463" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 J&I Elegance. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- Botão Flutuante do WhatsApp -->
+  <a href="https://wa.me/5547992567463" target="_blank" class="whatsapp-float" title="Fale pelo WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
